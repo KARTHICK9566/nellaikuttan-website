@@ -1,0 +1,706 @@
+<html>
+
+
+	
+	<head>
+	  <title>Project1</title>
+	  <meta charset="utf-8">
+	  <meta name="viewport" content="width=device-width, initial-scale=1">
+	  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+	  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+	  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	</head>
+	  
+	 <style>
+	 
+	
+		
+		.background{
+		background-image: url("https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/bg1.jpg");
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		height:130px;
+		}
+		
+	
+		
+		.delivery{
+		margin-top:20px;
+		display:flex;
+		align-items:center;
+	    }
+
+		.delivery h3{
+		font-size:20px;
+		margin-left:10px;
+		color:white;
+		}
+		
+		
+		.menu-bar {
+		 color: #0056b3;
+		font-weight: 600;
+		 
+		  padding:0 0 0 155px;
+		}
+
+		.menu-bar .navbar-nav > li > a {
+		  color: black;
+		  font-weight: 600;
+		  font-size: 15px;
+		  font-family: cursive;
+		  padding: 15px 0 0 25px;;
+		}
+
+		.menu-bar .navbar-nav > li > a:hover {
+		  background: #f5f5f5;
+		  color: #c00;
+		}
+		
+		.menu-bar{
+		background-image: url("https://www.getsnoozy.com/cdn/shop/files/Union_8e30df08-e726-4c85-85b7-9dcd9889f75a.png?v=1721252682");
+		height: 50px ;
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		width: 100%;
+		}
+		
+		
+		.chips{
+		background-image: url("https://img.freepik.com/free-photo/flat-lay-nacho-chips-potato-chips-with-copy-space_23-2148562649.jpg?semt=ais_hybrid&w=740&q=80");
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		
+		}
+		
+		
+		
+		.heading-text {
+		  font-family: 'Lobster', cursive;
+		  font-size: 25px;
+		  text-align: center;
+		}
+
+		.heading-text span {
+		  color: #e60000;
+		}
+		
+		.heading-text1 {
+		  font-family: 'Lobster', cursive;
+		  font-size: 35px;
+		  margin: 125px 0 55px 0;
+		}
+
+		.heading-text1 span {
+		  color: #e60000;
+		}
+		
+	
+		.product-cart{
+		background:#fff;
+		border-radius:12px;
+		padding:20px;
+		max-width:280px;
+		margin:auto;
+		box-shadow: 0 0 10px rgba(0,0,0,0.15);
+		text-align:center;
+
+		}
+		
+		.product-cart img{
+		width:100%;
+		border-radius:12px;
+		}
+				
+		.product-title{
+		 font-family:'Lobster', cursive;
+		 font-size:13px;
+		 margin:15px 0 5px;
+		 }
+		 
+		.price{
+		color:#e60000;
+		font-size:12px;
+		font-weight:bold;
+		margin-bottom:10px;
+		}
+		
+		.weight-title{
+		font-size:10px;
+		margin-bottom:10px;
+		}
+		
+		.weight-options{
+		display:flex;
+		justify-content:center;
+		gap:10px;
+		margin-bottom:20px;
+		}
+		
+		.weight{
+		  width:50px;
+		  height:30px;
+		  border-radius:20px;
+		  border:2px solid #ddd;
+		  display:flex;
+		  align-items:center;
+		  justify-content:center;
+		  cursor:pointer;
+		  position:relative;
+		}
+		
+		.weight.active{
+		  border-color:#28a745;
+		  color:#28a745;
+		  font-weight:bold;
+		}
+
+		.weight.active::after{
+		  content:"✓";
+		  position:absolute;
+		  top:-6px;
+		  right:-4px;
+		  background:#28a745;
+		  color:#fff;
+		  width:10px;
+		  height:10px;
+		  border-radius:50%;
+		  font-size:8px;
+		  display:flex;
+		  align-items:center;
+		  justify-content:center;
+		}
+
+		.add-cart{
+		  background:#e60000;
+		  color:#fff;
+		  border:none;
+		  padding:5px 12.5px;
+		  border-radius:25px;
+		  font-size:10px;
+		}
+		
+		.add-cart:hover{
+		  background:#c40000;
+		}
+		
+		.offer{
+		padding-top:150px;
+		}
+
+		.buy{
+		padding-top:150px;
+		}
+
+		iframe {
+		  border-radius: 20px;
+		}
+	
+		.contant{
+		background-image: url("https://indiasweethouse.in/cdn/shop/files/CopyofVajra1Kg.1.png?v=1729236749");
+		background-size: cover;
+		background-position: center;
+		background-repeat: no-repeat;
+		}
+		
+		
+		.social{
+		background-color: #FCFABB;
+		}
+	
+	.banner {
+		  position: relative;
+		}
+
+		.banner img {
+		  width: 100%;
+		  height: auto;
+		}
+
+		.banner-text {
+		  position: absolute;
+		  top: 25%;
+		  left: 8%;
+		  color: #1b1b1b;
+		  max-width: 500px;
+		}
+
+		.banner-text h1 {
+		  font-size: 42px;
+		  font-weight: bold;
+		}
+
+		.banner-text p {
+		  font-size: 16px;
+		  margin-top: 15px;
+		}
+
+		.banner-text .btn {
+		  margin-top: 15px;
+		  border-radius: 25px;
+		  padding: 10px 25px;
+		}
+		
+
+		.search-container{
+		margin:50px 0 0 0;
+		width:350px;
+		height:25px;
+	    display:flex;
+		border:1px solid #ccc;
+		background:#fff;
+		}
+		
+		.search-container input{
+		flex:1;
+		padding:15px;
+		font-size:16px;
+		outline:none;
+		height:25px;
+		}
+		
+		.search-container button{
+		width:50px;
+		height:33px;
+		background:#f5f5f5;
+		font-size:15px;
+		cursor:pointer;
+		border-left:1px solid #ccc;
+		}
+
+	 </style>
+	
+
+	<body>
+			
+			
+			<!--navbar-->
+			
+		
+			<div class="background">
+				<div class="image">
+					<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/logo-final.png" alt="" width="115px" height="105px">
+						<div class="navbar-form navbar-right">
+							<div class="search-container">
+								<input type="text" placeholder="Search your fav snack...">
+								<button>
+									<span class="glyphicon glyphicon-search" ></span>
+								</button>
+							</div>
+						</div>
+				</div>
+			</div>
+			<!--navbar menu-->
+			<nav class="navbar navbar-default menu-bar">
+				<div class="container-fluid">	
+					<div class="navbar-header">
+						<button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#menuNav">
+							<span class="icon-bar"></span>
+								<span class="icon-bar"></span>
+							<span class="icon-bar"></span>
+						</button>
+					</div>
+
+					<div class="collapse navbar-collapse" id="menuNav">
+						<ul class="nav navbar-nav">
+							<li class="active"><a href="file:///C:/Full%20stack/Project1.html">Home</a></li>
+								<li><a href="#">New Arrivals</a></li>
+									<li><a href="file:///C:/Full%20stack/Projectf2.html">Murukku Items</a></li>
+										<li><a href="file:///C:/Full%20stack/Projectf3.html">Chips</a></li>
+											<li><a href="file:///C:/Full%20stack/Projectf4.html">Sev Items</a></li>
+										<li><a href="file:///C:/Full%20stack/Projectf5.html">Sweet Items</a></li>
+									<li><a href="#">Kids Favorites</a></li>
+								<li><a href="#">Roasted Nuts</a></li>
+							<li><a href="#">Mixture Items</a></li>
+						</ul>
+					</div>
+				</div>
+			</nav>
+		
+		
+		<div id="mycarousel" class="carousel slide" data-ride="carousel">
+			<!--Indicators-->
+			<ol class="carousel-indicators">
+			<li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+			<li data-target="#myCarousel" data-slide-to="1"></li>
+			<li data-target="#myCarousel" data-slide-to="2"></li>
+			<li data-target="#myCarousel" data-slide-to="3"></li>
+			</ol>
+			<div class="carousel-inner">
+				<div class="item active">
+				<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/banner-main02.jpg" alt="" width="100%" class="img-responsive" >
+				</div>
+				
+				<div class="item">
+				<img src ="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/banner-main1.jpg" alt="" width="100%" class="img-responsive">
+				</div>
+				
+				<div class="item">
+				<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/banner001.jpg" alt="" width="100%" class="img-responsive">
+				</div>
+				
+				<div class="item">
+				<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/08/banner-2.jpeg" alt="" width="100%" class="img-responsive">
+				</div>
+			
+			</div>
+		</div>	
+			
+			
+		
+		<!--Snacks Item-->
+		<!--bg-img chips-->
+		<div class="chips">
+			<div class="container">
+				<div class="row">
+					<center><h1 class="heading-text">Crunch into <span> Categories</span></h1></center>
+						<div class="col-xs-6 col-sm-4 col-md-6 col-lg-6">
+							<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/tapioco-kuchi-chips-300x300.jpg"  alt="" width="165px" height="220px">
+						</div>
+								<div class="col-xs-6 col-sm-4 col-md-6 col-lg-6">
+									<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/tapioco-round-chips-300x300.jpg" alt="" width="165px" height="220px">
+								</div>
+				</div>				
+			</div>
+		
+			<div class="container">
+				<div class="row">
+					<center><h1 class="heading-text1"> Traditional South <span>Indian Snacks</span></h1></center><br>
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/spl-pepper-murukku-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Spl Pepper Murukku</div>
+										<div class="price">₹85.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+													<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+		
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/ring-murukku-orange-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Ring Murukku</div>
+										<div class="price">₹57.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+		
+		
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/spl-sev-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Special Sev</div>
+										<div class="price">₹60.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+		
+		
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/kara-kadalai-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Kara Kadalai</div>
+										<div class="price">₹62.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+				</div>
+			</div>
+		
+			<section class="offer">
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+							<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/murukku-offer.jpg" class="img-rounded" alt="" width="360px" height="230px" >
+						</div>
+								<div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+									<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/kid-combo.png" class="img-rounded" alt="" width="360px" height="230px"  >
+								</div>
+		
+						<div class="col-xs-12 col-sm-12 col-md-4 col-lg-4">
+							<video class="img-rounded img-responsive"
+									width="360"
+									height="230"
+									allow="autoplay"
+									controls preload="metadata">
+									<source src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/South-Indian-Snackers-Paradise.mp4" type="video/mp4">
+							</video>
+						</div>
+		
+					</div>
+				</div>
+			</section>
+		
+			<section class="buy">
+				<center><h1 class="heading-text">Buy your<span> all time favorites</span></h1></center>
+			</section>
+				<div class="container">
+					<div class="row">
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/Spl-Coconut-Milk-Murukku-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Achu Murukku</div>
+										<div class="price">₹85.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+		
+		
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/garlic-seedai-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Garlic Seedai</div>
+										<div class="price">₹57.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+															<br>
+							</div>
+						</div>
+		
+		
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/masala-murukku-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Masala Murukku</div>
+										<div class="price">₹57.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+		
+		
+		
+						<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+							<div class="product-cart">
+								<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/Achu-Murukku-300x300.jpg" alt="" width="280px" height="300px">
+									<div class="product-title">Spl Cocount Milk Murukku</div>
+										<div class="price">₹62.00</div>
+											<div class="weight-title">Weight</div>
+												<div class="weight-options">
+													<div class="weight active">150g</div>
+														<div class="weight">1Kg</div>
+															<div class="weight">500g</div>
+												</div>
+														<button class="add-cart">Add to cart</button>
+							</div>
+						</div>
+							
+					</div>
+				</div>
+			
+							<br>
+		
+	<!--bg-img-->
+				<div class="banner">
+					<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/center-banner.jpg" class="img-responsive">
+						<div class="banner-text">
+							<h1>Every pack carries a<br>legacy of flavor!</h1>
+							<p>
+							  Crafted from time-honored recipes and the finest native ingredients,
+							  our snacks bring you the authentic taste of tradition in every bite.
+							</p>
+							<a href="#" class="btn btn-danger">Buy Now</a>
+						</div>
+				</div>
+		
+				<div class="container">
+					<div class="row">
+						<center><h1 class="heading-text">Kid's favorite<span>  bites</span></h1></center>
+							<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3 ">
+								<div class="product-cart">
+									<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/Fryums-300x300.jpg" alt="" width="280px" height="300px">
+										<div class="product-title">Fryums</div>
+											<div class="price">₹28.00</div>
+												<div class="weight-title">Weight</div>
+													<div class="weight-options">
+														<div class="weight active">150g</div>
+															<div class="weight">1Kg</div>
+																<div class="weight">500g</div>
+													</div>
+															<button class="add-cart">Add to cart</button>
+								</div>
+							</div>
+		
+						
+							<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+								<div class="product-cart">
+									<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/oma-podi-300x300.jpg" alt="" width="280px" height="300px">
+										<div class="product-title">Oma Podi</div>
+											<div class="price">₹57.00</div>
+												<div class="weight-title">Weight</div>
+													<div class="weight-options">
+														<div class="weight active">150g</div>
+															<div class="weight">1Kg</div>
+														<div class="weight">500g</div>
+													</div>
+														<button class="add-cart">Add to cart</button>
+								</div>
+							</div>
+						<br>
+		
+							<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+								<div class="product-cart">
+									<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/pori-urndai-300x300.jpg" alt="" width="280px" height="300px">
+										<div class="product-title">Pori Urundai</div>
+											<div class="price">₹45.00</div>
+												<div class="weight-title">Weight</div>
+													<div class="weight-options">
+														<div class="weight active">150g</div>
+															<div class="weight">1Kg</div>
+														<div class="weight">500g</div>
+													</div>
+														<button class="add-cart">Add to cart</button>
+								</div>
+							</div>
+		
+							<div class="col-xs-6 col-sm-4 col-md-3 col-lg-3">
+								<div class="product-cart">
+									<img src="https://nellaikuttamsnacks.com/wp-content/uploads/2025/07/wheel-chips-300x300.jpg" alt="" width="280px" height="300px">
+										<div class="product-title">Wheel Chips</div>
+											<div class="price">₹28.00</div>
+												<div class="weight-title">Weight</div>
+													<div class="weight-options">
+														<div class="weight active">150g</div>
+															<div class="weight">1Kg</div>
+														<div class="weight">500g</div>
+													</div>
+															<button class="add-cart">Add to cart</button>
+								</div>
+							</div>
+					</div>
+				</div>
+		<br>
+		
+		<!--Social Media-->
+						<div class="social">
+							<div class="container">
+								<div class="row">
+									<center><h1 class="heading-text">Explore our snacks on<span> social media</span></h1></center>
+										<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+											<img src="https://scontent.fmaa2-1.fna.fbcdn.net/v/t39.30808-6/596396757_1393660679437958_1230830144393645719_n.jpg?stp=dst-jpg_s640x640_tt6&_nc_cat=102&cb2=99be929b-bd9a46d7&ccb=1-7&_nc_sid=127cfc&_nc_ohc=FV06ZmcOQsQQ7kNvwHKAIqr&_nc_oc=AdnbLzkG51weRlH3sTci_qV72u5RrvYNeOzBisD1U04RpS28MsbyUrYc6zl10aeB0qqiuOpGfGvDp2ls1NDLw_wI&_nc_zt=23&_nc_ht=scontent.fmaa2-1.fna&_nc_gid=ERYiS6QxfZIDSXDfCEjXoQ&oh=00_AfkxPy8sdoEV9kUaxq3bVfJx0jlF3ksjTEfJl_Bd4_SUDA&oe=695883AE" alt="" width="200" height="330" class="img-rounded">
+										</div>
+						
+										<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+											<img src="https://scontent.fmaa2-3.fna.fbcdn.net/v/t51.75761-15/484885745_17863909914360450_2485788171604942034_n.webp?stp=dst-jpg_tt6&_nc_cat=100&cb2=99be929b-bd9a46d7&ccb=1-7&_nc_sid=127cfc&_nc_ohc=z-H_XT2SFbUQ7kNvwHQPgpB&_nc_oc=AdmRRcjVB3TA11pC3E1I_82JE3simOwHicxrJNH_G5HG88CThmxLjqY_1hXbce3hY62dwKTWuqZ1ffPVo69h4PBq&_nc_zt=23&_nc_ht=scontent.fmaa2-3.fna&_nc_gid=uZqH0Yzt8WzQr9H-zVgA1Q&oh=00_Afko4b7Eh1gx3ge3-0sKcFs3KJ4KC2iIzDxPV_hTyy_BLg&oe=695862A7" alt="" width="200" height="330" class="img-rounded">
+										</div>
+						
+										<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+											<img src="https://scontent.fmaa2-3.fna.fbcdn.net/v/t39.30808-6/489425283_1188207609983267_6821867861808801471_n.jpg?_nc_cat=103&cb2=99be929b-bd9a46d7&ccb=1-7&_nc_sid=127cfc&_nc_ohc=ttp-cuXNjjYQ7kNvwFBxD49&_nc_oc=AdlviJ1J-SszLhJ-37aQbrh-EmWhVCVa3-n337f6ZM2Rv-PYsxBZuhTCtJJkNo9t21cK0xFTZKYncHr09PUNd_gT&_nc_zt=23&_nc_ht=scontent.fmaa2-3.fna&_nc_gid=H0Nc-9RyXnIuojFIbJ-Veg&oh=00_AfnQioG6B2FHhNUgfXSdLXLRMN4qQHcJs6ypmKoabMjFsw&oe=69588833" alt="" width="200" height="330" class="img-rounded">
+										</div>
+										
+										<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+											<img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCDx5M7iuOtJqRzDvemsoToaGhYw9Fvp8mP1DbAHRR4ObWat-8" alt="" width="200" height="330" class="img-rounded">
+										</div>
+								</div>
+							</div>
+						</div>
+		<br>
+		
+		<!--Products Certificates-->
+		<div class="container">
+			<div class="row">
+				<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+					<img src="https://homestride.in/cdn/shop/files/33.jpg?v=1680891415&width=3200" alt="" width="280px" height="200px" class="img-rounded">
+				</div>
+			
+				<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+					<img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhGwoh5K92Gpkjw4PiHCwGqy5gR5KkLS32FTmJERa519WF_zpO" alt="" width="280px" height="200px" class="img-rounded">
+				</div>
+			
+				<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+					<img src="https://shroomschocolatebar.co.uk/wp-content/uploads/2024/04/hyhh.png" alt="" width="280px" height="200px" class="img-rounded">
+				</div>
+				
+				<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+					<img src="https://i0.wp.com/justinanddexter.com/wp-content/uploads/2022/07/QUALITY.jpg?fit=420,315&ssl=1" alt="" width="280px" height="200px" class="img-rounded">
+				</div>
+			</div>
+		</div>
+		 <br>
+		</div>	
+		
+		<!--Contant Details-->
+		<div class="contant">
+			<div class="container">
+				<div class="row">
+		
+					<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+						<h2 style="font-family:courier;">About us</h2><br>
+						<p style="font-size:16px">Nellai kuttam was set up in the year-<br>
+						2003.taste and quality has been our<br>
+						motto since them.the secret behind <br>
+						company’s growth is the traditional&<br>
+						hygienic methods carried out in the<br>
+						manufaturing of all our products.</p><br>
+					</div>
+		
+					<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+						<h2 style="font-family:courier;">Useful Links</h2><br>
+						<p style="font-size:16px">About</p>
+						<p style="font-size:16px">Shop</p>
+						<p style="font-size:16px">Contant</p>
+						<p style="font-size:16px">My Account</p>
+					</div>
+		
+					<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+						<h2 style="font-family:courier;">Informations</h2><br>
+						<p style="font-size:16px">Privacy Policy</p>
+						<p style="font-size:16px">Privacy Policy</p>
+						<p style="font-size:16px">Cancellation & Refund Policy</p>
+						<p style="font-size:16px">Shipping/Delivery Policy</p>
+					</div>
+				
+					<div class="col-xs-12 col-sm-12 col-md-3 col-lg-3">
+						<h2 style="font-family:courier;">Contact Info</h2><br>
+						<p style="font-size:16px"><span class="glyphicon glyphicon-map-marker"> Plot No.B1,B2, Vignesh nagar, Chrompet Salai, Nanmangalam, Chennai - 129</span></p>
+						<p style="font-size:16px"><span class="glyphicon glyphicon-envelope"> nellaikuttamsnacks@gmail.com</span></p>
+						<p style="font-size:16px"><span class="glyphicon glyphicon-phone"> +918122058748/9543332799</span></p>
+					</div>
+				</div>
+			</div>
+		</div>
+		
+	</body>
+</html>
